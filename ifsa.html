@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devam Et</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff4b8b, #ff7eb3);
+      font-family: Arial, Helvetica, sans-serif;
+      padding: 20px;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(6px);
+      padding: 25px;
+      border-radius: 14px;
+      text-align: center;
+      width: 100%;
+      max-width: 370px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+      animation: fade 0.5s ease-out;
+    }
+
+    @keyframes fade {
+      from {opacity: 0; transform: translateY(12px);}
+      to   {opacity: 1; transform: translateY(0);}
+    }
+
+    p {
+      font-size: 18px;
+      font-weight: 500;
+      color: #222;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #ff2d70;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.25s;
+      font-weight: 600;
+    }
+
+    button:hover {
+      background: #e60054;
+      transform: translateY(-2px);
+    }
+
+    button:active {
+      transform: scale(0.96);
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+    <p>İfşaları görmek için devam et butonuna tıklayınız</p>
+    <button onclick="window.location.href='index.html'">Devam Et</button>
+  </div>
+
+</body>
+</html>
